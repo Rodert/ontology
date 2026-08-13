@@ -1,0 +1,19 @@
+{
+  "name": "ontology-knowledge-base",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An evolving ontology knowledge base, research notebook, and AI practice laboratory.",
+  "scripts": {
+    "dev": "vuepress dev docs",
+    "build": "vuepress build docs",
+    "clean": "vuepress dev docs --clean-cache"
+  },
+  "devDependencies": {
+    "@vuepress/bundler-vite": "2.0.0-rc.30",
+    "sass-embedded": "^1.99.0",
+    "vue": "^3.5.34",
+    "vuepress": "2.0.0-rc.30",
+    "vuepress-theme-hope": "2.0.0-rc.107"
+  },
+  "packageManager": "pnpm@11.19.0"
+}

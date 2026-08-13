@@ -1,0 +1,34 @@
+:root {
+  --vp-c-accent: #147d6f;
+  --vp-c-accent-bg: #147d6f;
+  --vp-c-accent-hover: #0d5b51;
+  --vp-c-bg: #fbfcfa;
+  --vp-font: Inter, "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+}
+
+[data-theme="dark"] {
+  --vp-c-accent: #53c5ae;
+  --vp-c-accent-bg: #167a6b;
+}
+
+.vp-hero-info-wrapper {
+  padding-block: 3.5rem 2.5rem;
+}
+
+.vp-hero-info-wrapper .vp-hero-title {
+  color: #115e59;
+  letter-spacing: 0;
+}
+
+.vp-hero-info-wrapper .vp-hero-description {
+  max-width: 48rem;
+  line-height: 1.8;
+}
+
+.vp-feature-item {
+  border-radius: 6px;
+}
+
+.vp-feature-item .vp-feature-title {
+  letter-spacing: 0;
+}
